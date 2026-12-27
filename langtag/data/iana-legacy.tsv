@@ -1,0 +1,93 @@
+art-lojban	art-lojban	g	Lojban	jbo	d
+az-arab	az-Arab	r	Azerbaijani in Arabic script		
+az-cyrl	az-Cyrl	r	Azerbaijani in Cyrillic script		
+az-latn	az-Latn	r	Azerbaijani in Latin script		
+be-latn	be-Latn	r	Belarusian in Latin script		
+bs-cyrl	bs-Cyrl	r	Bosnian in Cyrillic script		
+bs-latn	bs-Latn	r	Bosnian in Latin script		
+cel-gaulish	cel-gaulish	g	Gaulish		d
+de-1901	de-1901	r	German, traditional orthography		
+de-1996	de-1996	r	German, orthography of 1996		
+de-at-1901	de-AT-1901	r	German, Austrian variant, traditional orthography		
+de-at-1996	de-AT-1996	r	German, Austrian variant, orthography of 1996		
+de-ch-1901	de-CH-1901	r	German, Swiss variant, traditional orthography		
+de-ch-1996	de-CH-1996	r	German, Swiss variant, orthography of 1996		
+de-de-1901	de-DE-1901	r	German, German variant, traditional orthography		
+de-de-1996	de-DE-1996	r	German, German variant, orthography of 1996		
+en-boont	en-boont	r	Boontling		
+en-gb-oed	en-GB-oed	g	English, Oxford English Dictionary spelling	en-GB-oxendict	d
+en-scouse	en-scouse	r	Scouse		
+es-419	es-419	r	Latin American Spanish		
+i-ami	i-ami	g	Amis	ami	d
+i-bnn	i-bnn	g	Bunun	bnn	d
+i-default	i-default	g	Default Language		
+i-enochian	i-enochian	g	Enochian		d
+i-hak	i-hak	g	Hakka	hak	d
+i-klingon	i-klingon	g	Klingon	tlh	d
+i-lux	i-lux	g	Luxembourgish	lb	d
+i-mingo	i-mingo	g	Mingo		
+i-navajo	i-navajo	g	Navajo	nv	d
+i-pwn	i-pwn	g	Paiwan	pwn	d
+i-tao	i-tao	g	Tao	tao	d
+i-tay	i-tay	g	Tayal	tay	d
+i-tsu	i-tsu	g	Tsou	tsu	d
+iu-cans	iu-Cans	r	Inuktitut in Canadian Aboriginal Syllabic script		
+iu-latn	iu-Latn	r	Inuktitut in Latin script		
+mn-cyrl	mn-Cyrl	r	Mongolian in Cyrillic script		
+mn-mong	mn-Mong	r	Mongolian in Mongolian script		
+no-bok	no-bok	g	Norwegian Bokmal	nb	d
+no-nyn	no-nyn	g	Norwegian Nynorsk	nn	d
+sgn-be-fr	sgn-BE-FR	g	Belgian-French Sign Language	sfb	d
+sgn-be-nl	sgn-BE-NL	g	Belgian-Flemish Sign Language	vgt	d
+sgn-br	sgn-BR	r	Brazilian Sign Language	bzs	d
+sgn-ch-de	sgn-CH-DE	g	Swiss German Sign Language	sgg	d
+sgn-co	sgn-CO	r	Colombian Sign Language	csn	d
+sgn-de	sgn-DE	r	German Sign Language	gsg	d
+sgn-dk	sgn-DK	r	Danish Sign Language	dsl	d
+sgn-es	sgn-ES	r	Spanish Sign Language	ssp	d
+sgn-fr	sgn-FR	r	French Sign Language	fsl	d
+sgn-gb	sgn-GB	r	British Sign Language	bfi	d
+sgn-gr	sgn-GR	r	Greek Sign Language	gss	d
+sgn-ie	sgn-IE	r	Irish Sign Language	isg	d
+sgn-it	sgn-IT	r	Italian Sign Language	ise	d
+sgn-jp	sgn-JP	r	Japanese Sign Language	jsl	d
+sgn-mx	sgn-MX	r	Mexican Sign Language	mfs	d
+sgn-ni	sgn-NI	r	Nicaraguan Sign Language	ncs	d
+sgn-nl	sgn-NL	r	Dutch Sign Language	dse	d
+sgn-no	sgn-NO	r	Norwegian Sign Language	nsl	d
+sgn-pt	sgn-PT	r	Portuguese Sign Language	psr	d
+sgn-se	sgn-SE	r	Swedish Sign Language	swl	d
+sgn-us	sgn-US	r	American Sign Language	ase	d
+sgn-za	sgn-ZA	r	South African Sign Language	sfs	d
+sl-nedis	sl-nedis	r	Natisone dialect, Nadiza dialect		
+sl-rozaj	sl-rozaj	r	Resian, Resianic, Rezijan		
+sr-cyrl	sr-Cyrl	r	Serbian in Cyrillic script		
+sr-latn	sr-Latn	r	Serbian in Latin script		
+tg-arab	tg-Arab	r	Tajik in Arabic script		
+tg-cyrl	tg-Cyrl	r	Tajik in Cyrillic script		
+uz-cyrl	uz-Cyrl	r	Uzbek in Cyrillic script		
+uz-latn	uz-Latn	r	Uzbek in Latin script		
+yi-latn	yi-Latn	r	Yiddish, in Latin script		
+zh-cmn	zh-cmn	r	Mandarin Chinese	cmn	d
+zh-cmn-hans	zh-cmn-Hans	r	Mandarin Chinese (Simplified)	cmn-Hans	d
+zh-cmn-hant	zh-cmn-Hant	r	Mandarin Chinese (Traditional)	cmn-Hant	d
+zh-gan	zh-gan	r	Kan or Gan	gan	d
+zh-guoyu	zh-guoyu	g	Mandarin or Standard Chinese	cmn	d
+zh-hakka	zh-hakka	g	Hakka	hak	d
+zh-hans	zh-Hans	r	simplified Chinese		
+zh-hans-cn	zh-Hans-CN	r	PRC Mainland Chinese in simplified script		
+zh-hans-hk	zh-Hans-HK	r	Hong Kong Chinese in simplified script		
+zh-hans-mo	zh-Hans-MO	r	Macao Chinese in simplified script		
+zh-hans-sg	zh-Hans-SG	r	Singapore Chinese in simplified script		
+zh-hans-tw	zh-Hans-TW	r	Taiwan Chinese in simplified script		
+zh-hant	zh-Hant	r	traditional Chinese		
+zh-hant-cn	zh-Hant-CN	r	PRC Mainland Chinese in traditional script		
+zh-hant-hk	zh-Hant-HK	r	Hong Kong Chinese in traditional script		
+zh-hant-mo	zh-Hant-MO	r	Macao Chinese in traditional script		
+zh-hant-sg	zh-Hant-SG	r	Singapore Chinese in traditional script		
+zh-hant-tw	zh-Hant-TW	r	Taiwan Chinese in traditional script		
+zh-min	zh-min	g	Min, Fuzhou, Hokkien, Amoy, or Taiwanese		d
+zh-min-nan	zh-min-nan	g	Minnan, Hokkien, Amoy, Taiwanese, Southern Min, Southern Fujian, Hoklo, Southern Fukien, Ho-lo	nan	d
+zh-wuu	zh-wuu	r	Shanghaiese or Wu	wuu	d
+zh-xiang	zh-xiang	g	Xiang or Hunanese	hsn	d
+zh-yue	zh-yue	r	Cantonese	yue	d
