@@ -14,4 +14,9 @@ categories = ["internationalization", "localization", "command-line-utilities"]
 name = "langtag"
 path = "src/lib.rs"
 
+[[bin]]
+name = "langtag"
+path = "src/main.rs"
+doc = false
+
 [dependencies]
