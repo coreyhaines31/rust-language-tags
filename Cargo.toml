@@ -1,0 +1,17 @@
+[package]
+name = "langtag"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Parses and canonicalizes BCP 47 language tags (RFC 5646), names their subtags in English and adds or removes likely subtags"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-language-tags"
+readme = "README.md"
+keywords = ["bcp47", "language-tag", "locale", "rfc5646", "cldr"]
+categories = ["internationalization", "localization", "command-line-utilities"]
+
+[lib]
+name = "langtag"
+path = "src/lib.rs"
+
+[dependencies]
